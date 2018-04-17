@@ -1,4 +1,4 @@
-1. Upcoming/Ongoing Fiber/Microlens efforts
+## 1. Upcoming/Ongoing Fiber/Microlens efforts
 
 Reni: Developing a fiber test stand at UCO for an Akamai intern. Basic goal is to understand the wave-front phase coming out of the fiber.  Optical design has been started and the budget is available for this small project.  Improvements will be made after the summer, particularly with TMT-WFOS development in mind.  UCO has a permanent bench at UCO for future development.
 
@@ -11,55 +11,62 @@ Some funds (25% of Tim Miller's time for the next 2 months) available to work on
 Important to keep in mind that SSL is project funded; i.e., on soft money.  For SSL's involvement in FOBOS, need funds in place.  Are there scientists at SSL that we can interest in helping us pursue funding for FOBOS?
 
 
-2. Development needs for FOBOS
+## 2. Development needs for FOBOS
 
-ADC:
-    - Details need to be worked out about whether or not an ADC is needed.  Should have relevant data, just need to construct a report.  The report should consider the three different possible observing modes (single fibers, mini-IFUs, monolithic IFU).  This can be part of the work done during the conceptual study.
-    - Details of how the ADC affects the focal-plane axis and what that means for the instrument were unclear.  Maureen passed on a report from Drew Phillips about this.  E.g., the ADC imposes constraints on the size of the focal plane, the focal-plane is offset from the nominal Nasmyth axis and has to rotate during observations, and the positioners need to piston in z as well as move within the focal plane.  It's possible that a (cheap) hexapod could be used to gimble the focal plane.
+### ADC:
 
-Fiber ferules:
-    - FOBOS will nominally have 7-fiber mini-bundles used at integral collectors (not necessarily spatially resolved 7-fiber elements).  - Nick M. developed this technology for MaNGA and is obvious choice to help/lead this development.
-    - However, a different camera design (like being developed for fiber-WFOS) and some additional foreoptics could yield an on-sky aperture of ~1" for a single fiber.  Can we leverage this development for FOBOS?  What's most scientifically advantageous?
-    - Regardless of the above, we envision multiple observing modes that could include single-fiber observations, resolved small-bundle observations, and single monolithic IFU observations.  Each needs to be considered and weighed based on scientific merit.
+* Details need to be worked out about whether or not an ADC is needed.  Should have relevant data, just need to construct a report.  The report should consider the three different possible observing modes (single fibers, mini-IFUs, monolithic IFU).  This can be part of the work done during the conceptual study.
+* Details of how the ADC affects the focal-plane axis and what that means for the instrument were unclear.  Maureen passed on a report from Drew Phillips about this.  E.g., the ADC imposes constraints on the size of the focal plane, the focal-plane is offset from the nominal Nasmyth axis and has to rotate during observations, and the positioners need to piston in z as well as move within the focal plane.  It's possible that a (cheap) hexapod could be used to gimble the focal plane.
 
-Foreoptics and microlenses:
-    - Main concern raised was about controlling for telecentricity. Are the current WFOS and FOBOS microlens designs telecentric?  Reni and Tim to be in communication about this.
-    - Both here and for the ferules, we need to continually assess propagated effects on the science cases due to fiber bundle geometry and angle effects vs.  changing f/# and pupil / vignetting over the field.  The both near (image) and far field (FDR) can be impacted if there is not strong scrambling
+### Fiber ferules:
 
-Focal Plane:
-    - Format needs to consider:
-        - Phased development (see below)
-        - Science enabled
+* FOBOS will nominally have 7-fiber mini-bundles used at integral collectors (not necessarily spatially resolved 7-fiber elements).  - Nick M. developed this technology for MaNGA and is obvious choice to help/lead this development.
+* However, a different camera design (like being developed for fiber-WFOS) and some additional foreoptics could yield an on-sky aperture of ~1" for a single fiber.  Can we leverage this development for FOBOS?  What's most scientifically advantageous?
+* Regardless of the above, we envision multiple observing modes that could include single-fiber observations, resolved small-bundle observations, and single monolithic IFU observations.  Each needs to be considered and weighed based on scientific merit.
 
-Spectrographs:
-    - Need scientifically motivated decisions on the following:
-        - Add a 4th arm that push the spectral range to ~1.3 micron; a design is in hand but not a trivial implementation;  possible with advent of Germanium CCDs (1-2 years out); adding this wavelength range could entice JPL cosmologists to join the project.
-        - Is an increase of the resolution, particularly in the blue, scientifically useful.  DESI spectrograph has R~2500 in the blue.  Galactic archeology case discussed by Evan Kirby suggests only factor of ~2 gain (R~5k) becomes interesting.  What about nearby galaxy case?
-        - Critical to decide soon if we want to design a purpose built spectrograph vs. repeat the DESI design.  One break point could be to keep the current DESI camera designs but redesign the bench.  Need to assess the risk in adopting a new multiple camera design.  Advantage of using a fiber-WFOS spectrograph design is both the increase in resolution and the possibility of having single-fiber apertures of ~1".
+### Foreoptics and microlenses:
 
-Keck packaging:
-    - Unclear that there is room on Keck II to place the instrument.
-    - Claire Max suggested an additional structure could be built to hold the spectrographs below the Nasmyth deck.
-    - Nasmyth FOV limited by K1DM3 on Keck I.
-    - Will need a mechanical design in place to assess feasibility.
+* Main concern raised was about controlling for telecentricity. Are the current WFOS and FOBOS microlens designs telecentric?  Reni and Tim to be in communication about this.
+* Both here and for the ferules, we need to continually assess propagated effects on the science cases due to fiber bundle geometry and angle effects vs.  changing f/# and pupil / vignetting over the field.  The both near (image) and far field (FDR) can be impacted if there is not strong scrambling
 
-Phased development:
-    - Secondary mirror slots on Keck-2 for a Phase-I instrument
-    - Is there scientific interest in (and unique capability gained by) having a "FOBOS-I" be a single, large-format IFU feeding a single DESI spectrograph with no ADC?
-    - What is the minimum amount of funding required to produce something interesting?  $4M?
-    - Significant synergy with LVM (Nick M.), FOBOS, and fiber-WFOS (if it is selected) development.  Nick has laid out a plan for this development that we need to consider.
-    - How do we sell a phased development to the community and funding agencies?  How do we avoid descoping to a phase-I instrument that never implements future phases?  What are the risks involved?
+### Focal Plane:
+* Format needs to consider:
+    * Phased development (see below)
+    * Science enabled
 
-3. Funding requests and/or other short-term action items:
-    - Need to produce a document with the schedule of known funding opportunities over the course of a year.
-    - Current scheme looks like:
-        - 0.5M  private donor to get us through PDR
-        - 4M    NSF-MRI
-        - 10M   NSF-MSIP (warning that this much money may not be available)
-    - Other opportunities include:
-        - DOE; interested in Euclid/LSST/WFIRST follow-up?  Maybe expect $fewM
-        - CalTech, JPL if scientifically interested
-    - It's possible that the horizon of the DESI and SDSS-V surveys could mean that DESI spectrographs become available by 2025-ish. Should we bank on expanding FOBOS on this timescale by buying these spectrographs once the surveys are finished?  What's the benefit, scientifically and budget-wise?
+### Spectrographs:
+
+* Need scientifically motivated decisions on the following:
+    * Add a 4th arm that push the spectral range to ~1.3 micron; a design is in hand but not a trivial implementation;  possible with advent of Germanium CCDs (1-2 years out); adding this wavelength range could entice JPL cosmologists to join the project.
+    * Is an increase of the resolution, particularly in the blue, scientifically useful.  DESI spectrograph has R~2500 in the blue.  Galactic archeology case discussed by Evan Kirby suggests only factor of ~2 gain (R~5k) becomes interesting.  What about nearby galaxy case?
+    * Critical to decide soon if we want to design a purpose built spectrograph vs. repeat the DESI design.  One break point could be to keep the current DESI camera designs but redesign the bench.  Need to assess the risk in adopting a new multiple camera design.  Advantage of using a fiber-WFOS spectrograph design is both the increase in resolution and the possibility of having single-fiber apertures of ~1".
+
+### Keck packaging:
+
+* Unclear that there is room on Keck II to place the instrument.
+* Claire Max suggested an additional structure could be built to hold the spectrographs below the Nasmyth deck.
+* Nasmyth FOV limited by K1DM3 on Keck I.
+* Will need a mechanical design in place to assess feasibility.
+
+### Phased development:
+
+* Secondary mirror slots on Keck-2 for a Phase-I instrument
+* Is there scientific interest in (and unique capability gained by) having a "FOBOS-I" be a single, large-format IFU feeding a single DESI spectrograph with no ADC?
+* What is the minimum amount of funding required to produce something interesting?  $4M?
+* Significant synergy with LVM (Nick M.), FOBOS, and fiber-WFOS (if it is selected) development.  Nick has laid out a plan for this development that we need to consider.
+* How do we sell a phased development to the community and funding agencies?  How do we avoid descoping to a phase-I instrument that never implements future phases?  What are the risks involved?
+
+## 3. Funding requests and/or other short-term action items:
+
+* Need to produce a document with the schedule of known funding opportunities over the course of a year.
+* Current scheme looks like:
+    * 0.5M  private donor to get us through PDR
+    * 4M    NSF-MRI
+    * 10M   NSF-MSIP (warning that this much money may not be available)
+* Other opportunities include:
+    * DOE; interested in Euclid/LSST/WFIRST follow-up?  Maybe expect $fewM
+    * CalTech, JPL if scientifically interested
+* It's possible that the horizon of the DESI and SDSS-V surveys could mean that DESI spectrographs become available by 2025-ish. Should we bank on expanding FOBOS on this timescale by buying these spectrographs once the surveys are finished?  What's the benefit, scientifically and budget-wise?
 
 
 
