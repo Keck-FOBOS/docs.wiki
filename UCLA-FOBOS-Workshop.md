@@ -1,18 +1,33 @@
 
-## Schedule:
+## Program:
 
-We'll send around a final program by Wednesday.  Apart from the speakers and titles, it won't deviate much from the tentative schedule we sent out in the workshop announcement:
+The updated program is below.  Please note that we've moved the start time to *10am*.
 
 ```
-   9:30 - 10:20     Introduction to FOBOS
-  10:20 - 11:00     Science Presentations
-  11:00 - 11:20     Coffee Break
-  11:20 - 12:20     Science Presentations
-  12:20 - 13:30     Lunch
-  13:30 - 14:45     Breakout Working Groups
-  14:45 - 15:00     Coffee Break
-  15:00 - 16:00     Round-table Discussion
-  16:00 - 16:30     Closing comments and Next steps
+10:00-10:30     KG Lee          FOBOS: Initial Concept and Existing Design
+10:30-10:45     Nick MacDonald  The fiber-WFOS design for TMT
+10:45-11:10     Kyle Westfall   Goals for the workshop and discussion
+
+11:10-11:30 Coffee Break
+
+11:30-11:45     Zheng Cai       Use the Keck/FOBOS to Study High-z Galaxy Protoclusters
+11:45-12:00     KG Lee          IGM Tomography at z=2-5
+12:00-12:15     Tobias Schmidt  Mapping quasar light echos in three dimensions with HI
+                                Lyman alpha forest tomography
+12:15-12:30     Dan Masters     Photo-z calibration for WFIRST with FOBOS
+
+12:30-13:30 Lunch
+
+13:30-13:45     Kyle Westfall   Galaxy-evolution science with IFUs on Keck
+13:45-14:00     Anson Lam       Optical Spectroscopy of WISE-selected galaxies and AGNs
+14:00-14:15     Mike Rich       Stellar populations in the Bulge and Local Group
+
+14:15-15:15     Breakout Working Groups
+
+15:15-15:30 Coffee Break
+
+15:30-16:30     Round-table discussion
+16:30-17:00     Closing summary and next steps
 ```
 
 ## For Discussion:
