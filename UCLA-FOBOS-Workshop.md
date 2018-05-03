@@ -1,7 +1,7 @@
 
 ## Program:
 
-The updated program is below.  Please note that we've moved the start time to *10am*.
+The updated program is below.  Please note that we've moved the start time to **10am**.
 
 ```
 10:00-10:30     KG Lee          FOBOS: Initial Concept and Existing Design
