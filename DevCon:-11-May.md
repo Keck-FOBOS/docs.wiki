@@ -1,6 +1,8 @@
 Agenda:
  - Microlens development (Tim, KG)
 
+Optimize for throughput; telecentricity errors leads to greater FRD; if few % then need to quantify and address.
+
  - FOBOS UCLA workshop debrief
  
 	- Talks can be found here:
