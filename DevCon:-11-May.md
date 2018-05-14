@@ -1,3 +1,39 @@
+-- Notes --
+
+Microlens Development (Tim, KG)
+     - using model of Keck focal plane: 20’ field
+     - examining full DESI wavelength bandpass
+     - 0.46 arcsec pitch: made smaller to handle chromatic aberration and fit pupil on DESI’s 107 um fiber
+     - still not telecentric: need to quantify error contribution and compare to stack up from other terms
+
+     - effects from changing field position
+          - imact of de-focus seems manageable - needs further work to include PSF
+          - foreoptics are not obviously needed - lenslet size is manufacturable
+               - be careful: laser drilled fiber bundles may have too thin a wall thickness to match the pitch without foreoptics
+          - how well has the Keck focal plane image quality been characterized as function of radius?
+               - mainly just modeled, e.g., based on ADC work by Drew — no quantitative measurements
+               - guiders may be more helpfu than say, LRIS, where de-coupling the instrument effects would be hard
+
+
+UCLA Workshop Debrief Discussion
+
+What kind of spectrographs
+     - WFOS-like spectrographs with larger fibers?
+     - Could DESI specs be used at bluer wavelengths?
+          - Bluer sensitivity would make FOBOS more unique
+     - Use of DESI design saves some cost (in design) and some risk (at least you know what you get)
+     - 4th arm to go into the near-IR?  Slit head is currently in position of where the third dichroic ought to go
+          - make a thrid “red” camera
+
+What spectral resolution?
+     - R~3500
+     - R~15,000
+
+GLAO
+     - existing slit mask drilling is not precise enough
+     - LRIS pixel sapmle and internal optics are sufficient
+     - DEIMOS FoV may be too large for correction: LRIS and MOSFIRE has been the focus; MOSFIRE slits are on-axis; MOSFIRE pixels are not currently over-sampled
+
 Agenda:
  - Microlens development (Tim, KG)
 
