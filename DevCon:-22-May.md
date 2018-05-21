@@ -1,9 +1,12 @@
 Agenda:
 =======
 
-White Paper (due 8 June)
- - Overleaf document [here](https://www.overleaf.com/15600261fykfjpznsdpz#/59256766/)
- - Science Case Development; see [here](https://www.overleaf.com/15611483cdhzxxhmcbps#/59306618/)
+Microlens Development (Reni, Tim, Mike)
+
+Spectrograph Discussion (David, KG, Pat)
+
+[White Paper](https://www.overleaf.com/15600261fykfjpznsdpz#/59256766/) (Kyle; due 8 June)
+ - [Science Case document](https://www.overleaf.com/15611483cdhzxxhmcbps#/59306618/)
  - Budget priorities:
    - a) Microlens Development; Detailed Throughput optimization
    - b) Spectrograph Design:
