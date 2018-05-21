@@ -1,7 +1,5 @@
-DevCon, 22 May 2018
-===================
-
 Agenda:
+=======
 
 White Paper (due 8 June)
  - Overleaf document [here](https://www.overleaf.com/15600261fykfjpznsdpz#/59256766/)
