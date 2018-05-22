@@ -6,7 +6,7 @@ UCLA Workshop Debrief Discussion
 Agenda:
  - Microlens development (Tim, KG)
    - using model of Keck focal plane: 20 arcmin field
-   - examining full DESI wavelength bandpass
+   - examining full DESI wavelength passband
    - 0.46 arcsec pitch: made smaller to handle chromatic aberration and fit pupil on DESI's 107 um fiber
      - still not telecentric: need to quantify error contribution and compare to stack up from other terms
      - optimize for throughput; telecentricity errors leads to greater FRD; if few % then need to quantify and address.
@@ -16,14 +16,14 @@ Agenda:
        - be careful: laser drilled fiber bundles may have too thin a wall thickness to match the pitch without foreoptics
           - how well has the Keck focal plane image quality been characterized as function of radius?
              - mainly just modeled, e.g., based on ADC work by Drew — no quantitative measurements
-             - guiders may be more helpfu than say, LRIS, where de-coupling the instrument effects would be hard
+             - guiders may be more helpful than say, LRIS, where de-coupling the instrument effects would be hard
 
  - FOBOS UCLA workshop debrief
    - Some notes from Kyle:
      - Talks can be found here: https://www.dropbox.com/sh/91tpbuf4vdcdote/AABGMoabrMuIgolGom6CCcxHa?dl=0
      - Little discussion-only time due to significant discussion during talks	
      - Discussion of placement of the instrument at Keck:
-       - Below Nasymth deck?  Constraints of fiber run length?
+       - Below Nasmyth deck?  Constraints of fiber run length?
      - Nick showed design using fiber-WFOS spectrograph
        - 1 arcsec apertures with single fibers with multiplex ~650
        - Higher resolution than DESI baseline
