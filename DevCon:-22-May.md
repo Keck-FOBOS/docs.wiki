@@ -19,3 +19,7 @@ Spectrograph Discussion (David, KG, Pat)
      - GLAO corrected FOV
    - e) Science Trades: How to best engage?
 
+Notes:
+======
+
+_Attending_:
