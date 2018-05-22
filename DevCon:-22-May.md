@@ -23,3 +23,5 @@ Notes:
 ======
 
 _Attending_:
+
+_Apologies_: Reni, Mike
