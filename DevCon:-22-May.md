@@ -7,6 +7,7 @@ Spectrograph Discussion (David, KG, Pat)
 
 [White Paper](https://www.overleaf.com/15600261fykfjpznsdpz#/59256766/) (Kyle; due 8 June)
  - [Science Case document](https://www.overleaf.com/15611483cdhzxxhmcbps#/59306618/)
+ - Throughput curves?
  - Budget priorities:
    - a) Microlens Development; Detailed Throughput optimization
    - b) Spectrograph Design:
