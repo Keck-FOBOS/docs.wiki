@@ -26,3 +26,6 @@ DESI Blue Channel
 Community Engagement
 --------------------
  - Keck Science Meeting (20-21 Sept)
+
+Regular Telecon Times?
+----------------------
