@@ -39,7 +39,7 @@ Community Engagement
    - However, given development stage and previous workshops, likely better to devote effort toward building a core science team that are all in and invested in discussing the details of FOBOS development.
    - We should think ahead toward a 1-day workshop ahead of the 2019 KSM.
 
- - Kevin and Kyle starting to make plans for individual/small group meetings in SoCal:
+ - Kevin and Kyle starting to make plans for individual/small group meetings:
    - UCI/UCR: Kevin recently talked with Michael Cooper at UCI, who is interested and suggested we meet at UC Riverside to engage people there.  Currently planning for last week of August.  Kevin will contact Michael about this.
    - UCSB: Possibly connect with Joe Hennawi and Crystal Martin near the KSM, driving up from LA.
    - UCSD: Kevin will be there in early Sept for other reasons.  We can plan to meet with Alison Coil and Shelley Wright.
