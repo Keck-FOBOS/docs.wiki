@@ -18,6 +18,8 @@ Funding Priorities
 (Star)Bugs Feasibility
 ----------------------
 
+Idea is to have AAO do a short (~2 week) feasibility study of using StarBugs with Keck/FOBOS and TMT/WFOS.  Will Saunders is very engaged and has already made quite some progress on a FOBOS design.  Case is very compelling.
+
 DESI Blue Channel
 -----------------
 
